@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Validated Registration
+</title>
+</head>
+<body>
+<h1>Student Registration</h1>
+<form>
+<label for="full">Full name:</label>
+<input id="full" name="full" required minlength="3" maxlength="40"
+        title="Use letters and spaces only"><br>
+<label for="mail">Email:</label><input id="mail" name="mail" type="email" required><br>
+<label for="age">Age:</label><input id="age" name="age" type="number" min="16" max="60" required><br>
+<label for="phone">Mobile:</label><input id="phone" name="phone" type="tel"
+       pattern="[0-9]{10}" title="Enter 10 digits" required><br>
+<label for="pwd">Password:</label><input id="pwd" name="pwd" type="password"
+       minlength="8" maxlength="20" required><br>
+<label for="date">Joining date:</label><input id="date" name="date" type="date" required><br>
+<button type="submit">Submit</button>
+</form>
+</body>
+</html>

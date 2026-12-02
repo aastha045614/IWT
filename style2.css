@@ -1,0 +1,6 @@
+/* style.css */
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif}
+header,nav,main{padding:16px}
+nav a{margin-right:12px;color:#174a7e}
+main{max-width:900px;margin:auto}

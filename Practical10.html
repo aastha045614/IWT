@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Accessible student page for Chitkara University CSE department.">
+    <title>Student Page | Chitkara University</title>
+    <style>
+        .skip-link { position: absolute; left: -999px; }
+        .skip-link:focus { left: 10px; top: 10px; background: #ffff00; padding: 8px; }
+        a:focus, input:focus, select:focus, textarea:focus, button:focus {
+            outline: 3px solid #0057d9;
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header>
+        <h1>Department of Computer Science and Engineering</h1>
+        <nav aria-label="Main navigation">
+            <a href="#courses">Courses</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <section id="courses" aria-labelledby="courses-heading">
+            <h2 id="courses-heading">Courses</h2>
+            <figure>
+                <img src="https://www.chitkara.edu.in/wp-content/themes/chitkara/images/2026/about/campus-infrastructure-banner-new-mob.webp" alt="Chitkara University campus" width="400" height="260">
+                <figcaption>Chitkara University campus</figcaption>
+            </figure>
+
+            <table>
+                <caption>Semester 1 subjects</caption>
+                <thead>
+                    <tr><th scope="col">Subject</th><th scope="col">Code</th></tr>
+                </thead>
+                <tbody>
+                    <tr><th scope="row">Structured Programming Concepts</th><td>26CSE0105</td></tr>
+                    <tr><th scope="row">Introduction to Web Technologies</th><td>26CSE0106</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact Form</h2>
+            <p>Fields marked with * are required.</p>
+
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Your details</legend>
+
+                    <p>
+                        <label for="name">Full name *</label><br>
+                        <input type="text" id="name" name="name" required autocomplete="name">
+                    </p>
+
+                    <p>
+                        <label for="email">Email *</label><br>
+                        <input type="email" id="email" name="email" required autocomplete="email">
+                    </p>
+
+                    <p>
+                        <label for="course">Course</label><br>
+                        <select id="course" name="course">
+                            <option>Web Technologies</option>
+                            <option>Structured Programming</option>
+                        </select>
+                    </p>
+
+                    <p>Preferred contact:</p>
+                    <input type="radio" id="byemail" name="contact" value="email" checked>
+                    <label for="byemail">Email</label>
+                    <input type="radio" id="byphone" name="contact" value="phone">
+                    <label for="byphone">Phone</label>
+
+                    <p>
+                        <label for="msg">Message</label><br>
+                        <textarea id="msg" name="msg" rows="4" cols="40"></textarea>
+                    </p>
+
+                    <button type="submit">Send message</button>
+                </fieldset>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Department of CSE, Chitkara University</p>
+    </footer>
+
+</body>
+</html>

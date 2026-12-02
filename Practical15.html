@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campus News</title>
+<style>
+*{
+    box-sizing:border-box
+}
+body{
+    margin:0;
+    font-family:Arial;
+    font-size:1rem
+}
+header{
+    background:#17365d;
+    color:white;
+    padding:2vh 4vw
+}
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:2rem auto;
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:2rem
+}
+article,aside{
+    padding:1.2rem;
+    background:#f0f3f8;
+    border-radius:8px
+}
+h1{
+    font-size:clamp(1.5rem,4vw,2.5rem)
+}
+@media(max-width:700px)
+{
+    .container{grid-template-columns:1fr;
+               width:94%}}
+</style>
+</head>
+<body>
+<header>
+    <h1>Campus News</h1><p>Updates from university life</p>
+</header>
+<main class="container">
+<article>
+    <h2>Innovation Week Announced</h2>
+<p>Students can participate in workshops, demonstrations and project showcases.</p>
+</article>
+<aside>
+    <h2>Quick Updates</h2>
+    <p>Registration information will be shared through the student portal.</p>
+</aside>
+</main>
+</body>
+</html>

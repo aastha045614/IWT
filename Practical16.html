@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pseudo Demo</title>
+<style>
+  body { font-family: Arial; text-align: center; background: #f4f6fb; }
+  h1::before { content: "★ "; color: orange; }
+  h1::after  { content: " ★"; color: orange; }
+  ul { list-style: none; padding: 0; width: 300px; margin: auto; }
+  li { padding: 10px; background: white; margin: 5px; }
+  li::before { content: "✔ "; color: green; }
+  li:first-child { font-weight: bold; }
+  li:nth-child(even) { background: #e3e9ff; }
+  li:hover { background: #ffe8a3; cursor: pointer; }
+  a { color: blue; }
+  a:visited { color: purple; }
+  a:hover::after { content: " → opens Chitkara website"; color: gray; }
+  input:focus { border: 2px solid green; outline: none; }
+  input:valid { background: #e5ffe5; }
+  input:invalid { background: #ffe5e5; }
+  .new::after { background: red; color: white;
+                font-size: 10px; padding: 2px 5px; margin-left: 8px; }
+  p::first-letter { font-size: 2em; color: crimson; }
+</style>
+</head>
+<body>
+  <h1>My Courses</h1>
+  <p>Hover over the items and try the email box.</p>
+  <ul>
+    <li>HTML</li>
+    <li class="new">CSS</li>
+    <li>JavaScript</li>
+    <li>C Programming</li>
+  </ul>
+  <p><a href="https://www.chitkara.edu.in">Chitkara University</a></p>
+  <input type="email" placeholder="Enter your email" required>
+</body>
+</html>
